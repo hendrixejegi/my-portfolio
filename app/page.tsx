@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Footer, Header, ProjectLinks, Tags } from "./components";
 import { contact, education, quizpop, skills, supportingProjects } from "./content";
@@ -53,8 +54,16 @@ export default function Home() {
 
           <section id="about" className="about">
             <div className="wrap split">
-              <h2>About me</h2>
+              <div className="about-portrait">
+                <Image
+                  src="/portfolio-picture.webp"
+                  alt="Portrait of Hendrix Ejegi"
+                  fill
+                  sizes="(max-width: 23rem) calc(100vw - 3.5rem), (max-width: 42rem) 19rem, (max-width: 68rem) 40vw, 27.5rem"
+                />
+              </div>
               <div>
+                <h2>About me</h2>
                 <p>I’m Hendrix, a frontend developer based in Rivers, Nigeria. I like turning designs into interfaces people can use, from the first mobile layout to the details of loading, feedback, and state.</p>
                 <p>At Calmify Technologies, I worked with a remote team on mental wellness tools. I built responsive pages, connected REST APIs, and refactored components in an existing codebase.</p>
                 <a className="text-link" href="/resume.pdf">View résumé (PDF)</a>
