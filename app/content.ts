@@ -38,32 +38,8 @@ type ExampleStanding = {
 	afterQuestionFour: {
 		rank: number;
 		points: number;
-		movement: 'Stayed in place' | 'Moved up' | 'Moved down';
+		movement: 'No rank change' | 'Up 1 place' | 'Down 1 place';
 	};
-};
-
-export const quizpopStory = {
-	overview:
-		'A host runs a live quiz while participants answer questions and earn points. My team and I built the main quiz feature together. I built the leaderboard and scoring interfaces, including rank movement, points earned, and answer feedback.',
-	rankingOptions: [
-		{
-			title: 'Award a speed bonus',
-			text: 'Give extra points to the first participant to submit. A faster connection could make a later submission reach the server first, so server arrival order was an unreliable basis for the bonus.',
-		},
-		{
-			title: 'Ask a tiebreaker question',
-			text: 'Give tied participants another question to decide the result.',
-		},
-		{
-			title: 'Share the rank',
-			text: 'Give participants with the same total the same rank. If two people tie for first, they both see rank 1 and the next person sees rank 3.',
-		},
-	],
-	participants:
-		'After each question, participants see their current rank and whether they moved up, moved down, or stayed in place. When the quiz ends, they can see the full leaderboard, a top-three view, and their answer feedback.',
-	host: 'The host can monitor the quiz and see the leaderboard while the session is still running.',
-	soloWork:
-		'After the team build, I continued working on QuizPop independently. I improved authentication and worked on organizations, dashboards, and shared quizzes.',
 };
 
 export const quizpopLeaderboardExample: readonly ExampleStanding[] = [
@@ -73,18 +49,18 @@ export const quizpopLeaderboardExample: readonly ExampleStanding[] = [
 		afterQuestionFour: {
 			rank: 1,
 			points: 400,
-			movement: 'Stayed in place',
+			movement: 'No rank change',
 		},
 	},
 	{
 		name: 'Ben',
 		afterQuestionThree: { rank: 1, points: 300 },
-		afterQuestionFour: { rank: 2, points: 300, movement: 'Moved down' },
+		afterQuestionFour: { rank: 2, points: 300, movement: 'Down 1 place' },
 	},
 	{
 		name: 'Chi',
 		afterQuestionThree: { rank: 3, points: 200 },
-		afterQuestionFour: { rank: 2, points: 300, movement: 'Moved up' },
+		afterQuestionFour: { rank: 2, points: 300, movement: 'Up 1 place' },
 	},
 ];
 
